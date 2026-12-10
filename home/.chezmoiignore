@@ -1,0 +1,5 @@
+.config/umbriel/noctalia.toml
+.config/umbriel/effects/acous_audio
+.config/umbriel/effects/acous_audio/**
+.config/umbriel/effects/acous_audio_16
+.config/umbriel/effects/acous_audio_16/**

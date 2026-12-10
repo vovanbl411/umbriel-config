@@ -1,0 +1,7 @@
+/home/private_dot_config/umbriel/noctalia.toml
+*.log
+*.tmp
+*.bak
+*~
+/home/private_dot_config/umbriel/effects/acous_audio/
+/home/private_dot_config/umbriel/effects/acous_audio_16/
