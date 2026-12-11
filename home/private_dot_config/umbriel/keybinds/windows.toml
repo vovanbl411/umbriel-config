@@ -64,10 +64,10 @@
 "Mod+Shift+Grave" = "window-toggle-scratchpad terminal"
 
 # Показать следующее окно scratchpad или скрыть текущее.
-"Mod+Ctrl+N" = "scratchpad-window-cycle terminal"
+"Mod+Ctrl+Grave" = "scratchpad-window-cycle terminal"
 
 # Закрепить активное окно, в том числе из scratchpad.
-"Mod+Ctrl+Q" = "window-toggle-pinned"
+"Mod+Ctrl+P" = "window-toggle-pinned"
 
 # Запустить Kitty сразу в плавающем режиме.
-"Mod+Shift+Return" = { action = "spawn-floating kitty", repeat = false }
+"Mod+Shift+T" = { action = "spawn-floating kitty", repeat = false }

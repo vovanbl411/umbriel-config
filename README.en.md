@@ -71,7 +71,32 @@ checks before deployment. Removing a source entry does not delete its old live c
 
 ## Shortcuts and gestures
 
-`Mod` is `Super`.
+`Mod` is `Super`. For directional navigation, H/J/K/L and the arrow keys
+mean left/down/up/right. Workspaces use only the vertical directions.
+
+| Modifiers | Directional action |
+| --- | --- |
+| `Mod` | Focus a window |
+| `Mod+Ctrl` | Move a column left/right or a window up/down |
+| `Mod+Alt` | Switch workspace |
+| `Mod+Ctrl+Alt` | Move a column to the adjacent workspace |
+| `Mod+Shift` | Focus an output |
+| `Mod+Shift+Ctrl` | Move a column to another output |
+
+For workspaces, J/Down means next and K/Up means previous. With `Mod`,
+U/I, Page Down/Page Up and wheel down/up still switch workspaces; add `Ctrl`
+to move a column instead. `Mod+1`–`Mod+9` select a workspace by number;
+add `Ctrl` to move a column there. `Mod+Shift` with U/I or Page Down/Page Up
+still reorders the workspace itself.
+
+Mnemonic shortcuts:
+
+- **T — terminal:** `Mod+T` opens Kitty; `Mod+Shift+T` opens it floating.
+- **Grave — terminal scratchpad:** `Mod+Grave` shows or hides it;
+  `Mod+Shift+Grave` moves the focused window into or out of it;
+  `Mod+Ctrl+Grave` cycles to the next scratchpad window or hides the current one.
+- **C — calculator:** `Mod+Shift+C` launches `qalculate-gtk`.
+- **P — pin:** `Mod+Ctrl+P` toggles pinning for the focused window.
 
 | Binding or setting | Configured behavior |
 | --- | --- |

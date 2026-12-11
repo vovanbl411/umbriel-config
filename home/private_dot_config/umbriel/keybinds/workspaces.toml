@@ -1,5 +1,16 @@
 [keybinds]
 
+# Mod+Alt с J/K или стрелками вверх/вниз переключает рабочее пространство,
+# а Mod+Ctrl+Alt переносит колонку в соседнее рабочее пространство.
+"Mod+Alt+J" = "workspace-next"
+"Mod+Alt+K" = "workspace-previous"
+"Mod+Alt+Down" = "workspace-next"
+"Mod+Alt+Up" = "workspace-previous"
+"Mod+Ctrl+Alt+J" = "column-move-to-workspace-next"
+"Mod+Ctrl+Alt+K" = "column-move-to-workspace-previous"
+"Mod+Ctrl+Alt+Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Alt+Up" = "column-move-to-workspace-previous"
+
 # Page Up/Down и I/U переключают рабочее пространство. Ctrl переносит
 # колонку, Shift меняет позицию самого рабочего пространства.
 "Mod+Page_Down" = "workspace-next"

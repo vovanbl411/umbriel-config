@@ -6,7 +6,7 @@
 "Mod+Space" = { action = "keyboard-layout-next", repeat = false }
 "Mod+T" = { action = "spawn kitty", repeat = false }
 "Mod+B" = { action = "spawn firefox", repeat = false }
-"Mod+Shift+Q" = { action = "spawn qalculate-gtk", repeat = false }
+"Mod+Shift+C" = { action = "spawn qalculate-gtk", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
 
 # Обзор и управление перехватом сочетаний.
